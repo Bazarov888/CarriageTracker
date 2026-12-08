@@ -6,7 +6,7 @@ this file only says how the work is done and keeps the backlog.
 ## The mod
 
 Server-side V Rising mod (BepInEx IL2CPP, .NET 6, VampireCommandFramework): carriages on the map for everyone,
-chat announcements, automatic carriage starts per act, longer-lasting loot. MIT, author Bazarov, GUID
+chat announcements, automatic carriage starts per act, longer-lasting loot. PolyForm Noncommercial 1.0.0 (MIT up to 1.0.26), author Bazarov, GUID
 `CarriageTracker`, published on Thunderstore as Bazarov/CarriageTracker. Called CaravanTracker until 1.0.11.
 It runs on the owner's own PvE server (Brutal, Bloodcraft and about 18 other mods, see the README's compatibility
 table), which is where every fix is tested.

@@ -203,7 +203,7 @@ Without the cleanup, routes blocked by `Source = Mod` would stay without carriag
 - Removing buffs follows [KindredCommands](https://thunderstore.io/c/v-rising/p/odjit/KindredCommands/) and Bloodcraft.
 - Acts follow the [V Blood list](https://vrising.fandom.com/wiki/V_Blood_Carriers); routes and regions follow the [Carriage](https://wiki.v-ris.ing/w/Carriage) wiki page.
 
-License: MIT.
+License: [PolyForm Noncommercial 1.0.0](LICENSE). Free for personal and other noncommercial use; commercial use needs a paid license from the author (contact: https://github.com/Bazarov888). Versions up to 1.0.26 were released under MIT and stay under MIT.
 
 ---
 
