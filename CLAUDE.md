@@ -90,3 +90,8 @@ Good remarks not done yet. Add new ones here with the date and where they came f
   that lost its cart gets a new one; if it does, `RunLogic` (cart lost, `LoopCartLost`) and auto-start limits
   must know.
 - Repository: NuGet lock file (needs a restore with NuGet, so a CI step that commits it or a local machine with NuGet). Dependabot is on since 1.0.26, for GitHub Actions only.
+- Tags, 09.12: main was rewritten 09.12 (all commits authored Bazarov888, no AI trailers), but the release tags
+  v1.0.11–v1.0.26 still point to the old commits (the cloud session's git proxy refuses tag pushes). From a machine
+  with push access: `git tag -f <tag> <new sha>` for each (map: same tree / same order of commits on the new main;
+  the list was given to the owner in chat on 09.12) and `git push --force origin --tags`. Releases and their DLLs
+  are not affected.
