@@ -46,6 +46,12 @@ table), which is where every fix is tested.
   game check, the mod's errors and warnings since the start, memory line and watch, container, kills, the host);
   again 10 minutes later for the first memory line.
 
+## Language
+
+Everything in this repository is written in English: code comments, docs, README, CHANGELOG,
+commit messages, review notes. Player-facing chat texts stay localized through `Lang`
+(that is a feature of the mod, not documentation).
+
 ## Working with the owner
 
 - Short, plain answers; a simple question gets a simple answer without a round of tool calls.
