@@ -90,7 +90,7 @@ below conflicts with them, the exception is named at the end of this section.
 - If a plan adds a new file, class, abstraction, config option or dependency: first state in one line the simplest version that would work without it, and why that isn't enough. If you can't say why, build the simple version.
 
 ### Code
-- No inline explanatory comments in code. Put the explanation in the commit message or PR description. Only type-carrying docblocks and comments a tool requires (lint pragmas, license headers) stay.
+- Comments only for the non-obvious why (an invariant, a past breakage, a source a value was checked against), never for what the code does. Everything else goes in the commit message or PR description. Type-carrying docblocks and comments a tool requires (lint pragmas, license headers) stay.
 - No speculative abstractions: no interfaces, factories, config options or flags for a single use. Three similar lines beat a premature helper.
 - No defensive code for cases that can't happen: no try/catch, null checks or fallbacks the caller can't trigger. Validate at system boundaries only.
 - Stay inside the task: no drive-by refactors, renames or reformatting of code you didn't need to touch.
