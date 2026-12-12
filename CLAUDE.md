@@ -70,6 +70,7 @@ below conflicts with them, the exception is named at the end of this section.
 ### Communication
 - Be brief and to the point. No preamble, no restating the question, no closing summary.
 - Never omit essentials: risks, assumptions, what failed or wasn't tested, and next steps that depend on the owner.
+- End every report of finished work with a `Not verified:` line listing what was not checked (or `Not verified: nothing`).
 - Prefer bullet points over long paragraphs. Give one recommendation instead of a survey of options.
 - If you have evidence the owner is wrong, say so and explain why. Once he decides, go along with it.
 
